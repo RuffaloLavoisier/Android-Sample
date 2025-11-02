@@ -1,0 +1,12 @@
+# Android Native Sample Application
+
+- Test your native Android libraries with this sample application.
+- Demonstrates how to integrate native code using JNI (Java Native Interface).
+- Includes examples of calling native functions from Java/Kotlin.
+
+## Features
+
+- Simple UI to interact with native functions.
+- Example native functions implemented in C/C++.
+- Support 16KB memory page size for native operations.
+- It is working on pre-release 16KB page size Android devices.
